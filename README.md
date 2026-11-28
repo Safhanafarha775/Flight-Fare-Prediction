@@ -4,7 +4,6 @@
 Predict flight ticket prices from flight details.
 
 ## Dataset
-[Source name and link]
 10,683 rows and 11 columns. After removing 220 duplicates and 1 row with missing values, 10,462 rows remained.
 
 ## Approach
